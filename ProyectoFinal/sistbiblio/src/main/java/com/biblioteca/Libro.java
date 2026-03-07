@@ -1,19 +1,24 @@
 package com.biblioteca;
 
-import javafx.beans.property.SimpleStringProperty;
-
 public class Libro {
-    private final SimpleStringProperty id;
-    private final SimpleStringProperty titulo;
-    private final SimpleStringProperty autor;
+    private String id;
+    private String titulo;
+    private String autor;
+
+    // Constructor vacío para Jackson
+    public Libro() {}
 
     public Libro(String id, String titulo, String autor) {
-        this.id = new SimpleStringProperty(id);
-        this.titulo = new SimpleStringProperty(titulo);
-        this.autor = new SimpleStringProperty(autor);
+        this.id = id;
+        this.titulo = titulo;
+        this.autor = autor;
     }
 
-    public String getId() { return id.get(); }
-    public String getTitulo() { return titulo.get(); }
-    public String getAutor() { return autor.get(); }
+    // Getters y Setters
+    public String getId() { return id; }
+    public void setId(String id) { this.id = id; }
+    public String getTitulo() { return titulo; }
+    public void setTitulo(String titulo) { this.titulo = titulo; }
+    public String getAutor() { return autor; }
+    public void setAutor(String autor) { this.autor = autor; }
 }

@@ -6,15 +6,23 @@ public class Prestamo {
     private String nombreUsuario;
     private String fechaDevolucion;
 
-    public Prestamo(String id, String libro, String usuario, String fecha) {
-        this.idPrestamo = id;
-        this.tituloLibro = libro;
-        this.nombreUsuario = usuario;
-        this.fechaDevolucion = fecha;
+    // Constructor vacío para Jackson
+    public Prestamo() {}
+
+    public Prestamo(String idPrestamo, String tituloLibro, String nombreUsuario, String fechaDevolucion) {
+        this.idPrestamo = idPrestamo;
+        this.tituloLibro = tituloLibro;
+        this.nombreUsuario = nombreUsuario;
+        this.fechaDevolucion = fechaDevolucion;
     }
 
+    // Getters y Setters
     public String getIdPrestamo() { return idPrestamo; }
+    public void setIdPrestamo(String idPrestamo) { this.idPrestamo = idPrestamo; }
     public String getTituloLibro() { return tituloLibro; }
+    public void setTituloLibro(String tituloLibro) { this.tituloLibro = tituloLibro; }
     public String getNombreUsuario() { return nombreUsuario; }
+    public void setNombreUsuario(String nombreUsuario) { this.nombreUsuario = nombreUsuario; }
     public String getFechaDevolucion() { return fechaDevolucion; }
+    public void setFechaDevolucion(String fechaDevolucion) { this.fechaDevolucion = fechaDevolucion; }
 }
